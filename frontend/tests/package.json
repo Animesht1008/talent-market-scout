@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "description": "UI flow check for frontend/index.html (needs the backend running on :8000)",
+  "scripts": { "test": "node ui_flow.test.js" },
+  "devDependencies": { "jsdom": "^31.3.0" }
+}

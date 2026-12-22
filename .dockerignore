@@ -1,0 +1,15 @@
+# keep secrets, local envs and non-runtime files out of the image
+.git
+.github
+**/.env
+**/.venv
+**/venv
+**/__pycache__
+**/.pytest_cache
+backend/tests
+backend/evals
+samples
+docs
+*.md
+*.zip
+**/.cache

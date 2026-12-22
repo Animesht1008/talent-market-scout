@@ -1,0 +1,9 @@
+[project]
+name = "talent-market-scout"
+version = "1.0.0"
+description = "Human-in-the-loop LangGraph agent producing evidence-backed talent market briefs"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

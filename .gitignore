@@ -1,0 +1,13 @@
+*.egg-info/
+*.pyc
+.DS_Store
+.env
+.pytest_cache/
+.venv/
+Joveo*.pdf
+__pycache__/
+node_modules/
+venv/
+.cache/
+backend/.cache/
+.env.example

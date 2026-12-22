@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: talent-market-scout
+    runtime: docker
+    dockerfilePath: deploy/Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - { key: ADZUNA_APP_ID, sync: false }
+      - { key: ADZUNA_APP_KEY, sync: false }
+      - { key: LLM_MODEL, value: "google_genai:gemini-3.5-flash-lite" }
+      - { key: GOOGLE_API_KEY, sync: false }
+      - { key: ACCESS_CODE, sync: false }
+      - { key: RATE_LIMIT_PER_MIN, value: "6" }        # API calls per client per minute
+      - { key: MAX_RUNS_PER_HOUR, value: "30" }         # new analyses per hour, all clients (hard cap on LLM / Adzuna spend)
+      - { key: MAX_CONCURRENT_RUNS, value: "3" }

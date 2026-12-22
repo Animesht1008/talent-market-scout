@@ -1,0 +1,66 @@
+{
+  "questions_asked": [
+    "What specific discipline or function of engineering are you looking for, such as Software, Mechanical, or Civil?"
+  ],
+  "answers_given": [
+    "Software Engineer"
+  ],
+  "search_plan": {
+    "title_variants": [
+      "Software Engineer",
+      "Software Developer",
+      "Software Programmer",
+      "Application Developer",
+      "Back End Developer",
+      "Full Stack Developer"
+    ],
+    "title_match_terms": [
+      "software",
+      "developer",
+      "engineer",
+      "programmer"
+    ],
+    "exclude_title_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "junior",
+      "entry"
+    ],
+    "locations": [
+      "Texas, US",
+      "Austin, TX",
+      "Dallas, TX"
+    ],
+    "max_days_old": 60,
+    "target_postings": 30
+  },
+  "search_rounds": 2,
+  "postings_collected_raw": 150,
+  "duplicates_removed": 10,
+  "postings_relevant": 95,
+  "postings_analysed": 95,
+  "batches": 3,
+  "assumptions": [
+    "Assumed full-time employment",
+    "Assumed no specific remote/onsite preference needed for search",
+    "2 Adzuna page(s) in round 1 came from a local cache (at most 24 h old), so the newest postings may be missing.",
+    "2 Adzuna page(s) in round 2 came from a local cache (at most 24 h old), so the newest postings may be missing."
+  ],
+  "limitations": [
+    "All pay figures are annual amounts in the local market currency (USD); no currency conversion is applied (no defensible exchange-rate basis).",
+    "Postings measure employer demand, not candidate supply: the outlook is directional.",
+    "Adzuna descriptions are truncated snippets, so skill percentages are lower bounds.",
+    "Adzuna sample may not cover every employer or board.",
+    "77 postings carried Adzuna-*predicted* salaries, excluded from pay statistics.",
+    "1 postings had inconsistent salary data and were excluded."
+  ],
+  "errors": [],
+  "rejected_title_examples": [
+    "Data Validation Lead",
+    "Regional Test Manager",
+    "Omni Cloud Strategy & Advisory Manager",
+    "Lead Construction Project Manager",
+    "Technical Project Manager - Remote"
+  ]
+}

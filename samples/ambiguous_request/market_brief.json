@@ -1,0 +1,1750 @@
+{
+  "role": "Software Engineer",
+  "location": "Texas",
+  "expected_salary": null,
+  "generated_at": "2026-12-22T08:43:26+00:00",
+  "data_source": "Adzuna Jobs API (live postings)",
+  "summary": "The Texas market for Software Engineer features 95 relevant postings across 60 employers with a median salary of USD 150,800. Top employers include Amazon with 14 postings, Akamai Technologies, Inc. with 9 postings, and Charles Schwab with 4 postings. The market outlook is competitive, with top skills such as Java and AWS appearing in 13.7 percent of postings.",
+  "insights": [
+    {
+      "kind": "volume",
+      "finding": "95 relevant postings from 60 employers in the last 60 days.",
+      "confidence": "High",
+      "evidence_count": 95,
+      "evidence": [
+        {
+          "posting_id": "6016878110",
+          "title": "Gen AI Developer (Korean/English Bilingual)",
+          "company": "SBT Global, Inc.",
+          "url": "https://www.adzuna.com/details/6016878110?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016873171",
+          "title": "Backend Engineer (Python/FastAPI)",
+          "company": "Turing",
+          "url": "https://www.adzuna.com/details/6016873171?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016868493",
+          "title": "Senior Software Developer",
+          "company": "Turing",
+          "url": "https://www.adzuna.com/details/6016868493?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016844957",
+          "title": "Sr Application Systems Sales Engineer Manager",
+          "company": "On Time Hire",
+          "url": "https://www.adzuna.com/land/ad/6016844957?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=8E7D082675C8F1612385BDB4B610802475490B79"
+        },
+        {
+          "posting_id": "6016842547",
+          "title": "Sr Application Systems Sales Engineer Manager",
+          "company": "On Time Hire",
+          "url": "https://www.adzuna.com/land/ad/6016842547?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=744DA2A6A56C12C543E67AFC78230712CD5F6EAB"
+        }
+      ],
+      "reasoning": "95 relevant postings (>=30)"
+    },
+    {
+      "kind": "employers",
+      "finding": "Top hiring employers: Amazon (14), Akamai Technologies, Inc. (9), Charles Schwab (4); the top 3 account for 28% of relevant postings.",
+      "confidence": "High",
+      "evidence_count": 27,
+      "evidence": [
+        {
+          "posting_id": "6016067964",
+          "title": "Robotics Hardware Engineer, Data Center Robotics",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/details/6016067964?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016067572",
+          "title": "Senior Software Development Engineer in Test - Linux Performance",
+          "company": "Akamai Technologies, Inc.",
+          "url": "https://www.adzuna.com/details/6016067572?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "5998074784",
+          "title": ".Net Full Stack Developer",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/details/5998074784?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016068005",
+          "title": "Senior Engineer, SoC HAL",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/details/6016068005?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016067574",
+          "title": "Software Engineer II",
+          "company": "Akamai Technologies, Inc.",
+          "url": "https://www.adzuna.com/details/6016067574?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "5996249562",
+          "title": ".Net Angular Fullstack Engineer",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/details/5996249562?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "95 relevant postings (>=30)"
+    },
+    {
+      "kind": "recency",
+      "finding": "94 of 95 postings (99%) were posted in the last 14 days; median posting age is 0.9 days.",
+      "confidence": "High",
+      "evidence_count": 94,
+      "evidence": [
+        {
+          "posting_id": "6016878110",
+          "title": "Gen AI Developer (Korean/English Bilingual)",
+          "company": "SBT Global, Inc.",
+          "url": "https://www.adzuna.com/details/6016878110?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016873171",
+          "title": "Backend Engineer (Python/FastAPI)",
+          "company": "Turing",
+          "url": "https://www.adzuna.com/details/6016873171?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016868493",
+          "title": "Senior Software Developer",
+          "company": "Turing",
+          "url": "https://www.adzuna.com/details/6016868493?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016844957",
+          "title": "Sr Application Systems Sales Engineer Manager",
+          "company": "On Time Hire",
+          "url": "https://www.adzuna.com/land/ad/6016844957?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=8E7D082675C8F1612385BDB4B610802475490B79"
+        },
+        {
+          "posting_id": "6016842547",
+          "title": "Sr Application Systems Sales Engineer Manager",
+          "company": "On Time Hire",
+          "url": "https://www.adzuna.com/land/ad/6016842547?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=744DA2A6A56C12C543E67AFC78230712CD5F6EAB"
+        }
+      ],
+      "reasoning": "95 relevant postings (>=30)"
+    },
+    {
+      "kind": "salary",
+      "finding": "Median annual salary is USD 150,800 (middle 50%: USD 133,425 to USD 197,600), based on 17 postings; 17.9% of postings disclose usable pay.",
+      "confidence": "Medium",
+      "evidence_count": 17,
+      "evidence": [
+        {
+          "posting_id": "6016873171",
+          "title": "Backend Engineer (Python/FastAPI)",
+          "company": "Turing",
+          "url": "https://www.adzuna.com/details/6016873171?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016868493",
+          "title": "Senior Software Developer",
+          "company": "Turing",
+          "url": "https://www.adzuna.com/details/6016868493?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016810293",
+          "title": "Managing Director, Software Engineering",
+          "company": "West Monroe",
+          "url": "https://www.adzuna.com/details/6016810293?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016631845",
+          "title": "Full Stack Engineer",
+          "company": "Turing",
+          "url": "https://www.adzuna.com/details/6016631845?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016587948",
+          "title": "Senior Software Engineer",
+          "company": "Lynx Software Technologies, Inc.",
+          "url": "https://www.adzuna.com/details/6016587948?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "17 postings with usable salary (8-19)"
+    },
+    {
+      "kind": "skill",
+      "finding": "Java is requested in 13.7% of relevant postings (13 of 95).",
+      "confidence": "High",
+      "evidence_count": 13,
+      "evidence": [
+        {
+          "posting_id": "6016542724",
+          "title": "Software Engineer 3",
+          "company": "Expert Technology Services",
+          "url": "https://www.adzuna.com/details/6016542724?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016540849",
+          "title": "Java Developer",
+          "company": "TechNix LLC",
+          "url": "https://www.adzuna.com/details/6016540849?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016539986",
+          "title": "Software Engineer 3",
+          "company": "Zuven technologies Inc",
+          "url": "https://www.adzuna.com/details/6016539986?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016470853",
+          "title": "Java Developer",
+          "company": "TechNix LLC",
+          "url": "https://www.adzuna.com/land/ad/6016470853?se=NJEhqOP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=B660D3247FDB70E861F93C25DAC4D4596FED47D5"
+        },
+        {
+          "posting_id": "6016412909",
+          "title": "Software Engineer - Local Candidates only",
+          "company": "Startekk Inc",
+          "url": "https://www.adzuna.com/details/6016412909?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "13 of 95 postings (sample >=30, >=10 mentions)"
+    },
+    {
+      "kind": "skill",
+      "finding": "AWS is requested in 13.7% of relevant postings (13 of 95).",
+      "confidence": "High",
+      "evidence_count": 13,
+      "evidence": [
+        {
+          "posting_id": "6016067964",
+          "title": "Robotics Hardware Engineer, Data Center Robotics",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/details/6016067964?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016068005",
+          "title": "Senior Engineer, SoC HAL",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/details/6016068005?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016067870",
+          "title": "Infra Quality Engineer, (Infrastructure Reliability & Quality Engineer)",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/details/6016067870?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016067855",
+          "title": "Sr. Software Development Engineer, Trainium Systems",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/details/6016067855?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016067869",
+          "title": "Software Development Engineer, Trainium Systems",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/details/6016067869?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "13 of 95 postings (sample >=30, >=10 mentions)"
+    },
+    {
+      "kind": "skill",
+      "finding": "C# is requested in 11.6% of relevant postings (11 of 95).",
+      "confidence": "High",
+      "evidence_count": 11,
+      "evidence": [
+        {
+          "posting_id": "6015558644",
+          "title": ".NET Full Stack Developer",
+          "company": "Infosys",
+          "url": "https://www.adzuna.com/land/ad/6015558644?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=CD1BE337D5258BA8C1C4E5D4E8CE7A0A74426F36"
+        },
+        {
+          "posting_id": "6008592005",
+          "title": "Senior .NET Software Engineer with React",
+          "company": "EPAM Systems",
+          "url": "https://www.adzuna.com/details/6008592005?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6008584516",
+          "title": "Senior Platform Developer",
+          "company": "Cognizant",
+          "url": "https://www.adzuna.com/details/6008584516?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6007604880",
+          "title": ".Net Full-stack Engineer",
+          "company": "VDart Inc",
+          "url": "https://www.adzuna.com/details/6007604880?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6003558789",
+          "title": ".NET Full stack Developer with Angular",
+          "company": "Infosys",
+          "url": "https://www.adzuna.com/land/ad/6003558789?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=13504AC4E423405A338A97B5478D62B5A28ADBE9"
+        }
+      ],
+      "reasoning": "11 of 95 postings (sample >=30, >=10 mentions)"
+    },
+    {
+      "kind": "skill",
+      "finding": "Python is requested in 6.3% of relevant postings (6 of 95).",
+      "confidence": "Medium",
+      "evidence_count": 6,
+      "evidence": [
+        {
+          "posting_id": "6016873171",
+          "title": "Backend Engineer (Python/FastAPI)",
+          "company": "Turing",
+          "url": "https://www.adzuna.com/details/6016873171?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016067576",
+          "title": "Software Development Engineer in Test II (Python)",
+          "company": "Akamai Technologies, Inc.",
+          "url": "https://www.adzuna.com/details/6016067576?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016569210",
+          "title": "AI/ML / Python / LangChain / REST Api / TypeScript Engineer",
+          "company": "Tandym",
+          "url": "https://www.adzuna.com/details/6016569210?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016539987",
+          "title": "Quick Hire Kafka Automation Engineer at Plano TX",
+          "company": "Okaya Inc",
+          "url": "https://www.adzuna.com/details/6016539987?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6010157200",
+          "title": "AWS Full Stack Developer (AWS AgentCore, AWS Bedrock , AI Agent, RAG) : Hands on Developer",
+          "company": "K Anand Corporation",
+          "url": "https://www.adzuna.com/land/ad/6010157200?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=F41F388054594926DA0587EBCCFD24C1B73C0F7B"
+        }
+      ],
+      "reasoning": "6 of 95 postings (sample >=10, >=3 mentions)"
+    },
+    {
+      "kind": "skill",
+      "finding": "NET is requested in 6.3% of relevant postings (6 of 95).",
+      "confidence": "Medium",
+      "evidence_count": 6,
+      "evidence": [
+        {
+          "posting_id": "6008592005",
+          "title": "Senior .NET Software Engineer with React",
+          "company": "EPAM Systems",
+          "url": "https://www.adzuna.com/details/6008592005?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "5998416409",
+          "title": ".Net Developer",
+          "company": "Apex Systems",
+          "url": "https://www.adzuna.com/land/ad/5998416409?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=5370FEEF7859AA7E504932D8317FDF52CA1A2CB2"
+        },
+        {
+          "posting_id": "5996249562",
+          "title": ".Net Angular Fullstack Engineer",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/details/5996249562?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "5996234539",
+          "title": "Senior Full Stack .NET Engineer, Team Lead Advisor Services Technology",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/land/ad/5996234539?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=2B096D7D689460EE90E7AC930808FA9C905F96F5"
+        },
+        {
+          "posting_id": "5996233791",
+          "title": "Full Stack .NET/Angular Developer",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/land/ad/5996233791?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=702571A9E34BE18D77485B74CE525E7DD6F92C69"
+        }
+      ],
+      "reasoning": "6 of 95 postings (sample >=10, >=3 mentions)"
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_min": 133425.0,
+    "salary_max": 197600.0,
+    "currency": "USD",
+    "salary_period": "annual",
+    "salary_note": "Middle 50% of posted annual salaries (P25-P75).",
+    "top_skills": [
+      "Java",
+      "AWS",
+      "C#",
+      "Python",
+      "NET",
+      "REST APIs",
+      "TypeScript",
+      "React"
+    ]
+  },
+  "hiring_outlook": {
+    "classification": "Competitive",
+    "reason": "Competitive: 60 employers competing for the profile (+2) (directional: postings measure employer demand, not candidate supply)",
+    "signals": [
+      "60 employers competing for the profile (+2)"
+    ]
+  },
+  "demand": {
+    "relevant_postings": 95,
+    "unique_employers": 60,
+    "top_employers": [
+      [
+        "Amazon",
+        14
+      ],
+      [
+        "Akamai Technologies, Inc.",
+        9
+      ],
+      [
+        "Charles Schwab",
+        4
+      ],
+      [
+        "Turing",
+        3
+      ],
+      [
+        "On Time Hire",
+        3
+      ]
+    ],
+    "median_age_days": 0.9,
+    "posted_last_7_days": 79,
+    "posted_last_14_days": 94
+  },
+  "compensation": {
+    "currency": "USD",
+    "period": "annual",
+    "postings_with_valid_salary": 17,
+    "postings_with_predicted_salary_excluded": 77,
+    "postings_with_invalid_salary_excluded": 1,
+    "disclosure_rate_pct": 17.9,
+    "min": 100360.0,
+    "p25": 133425.0,
+    "median": 150800.0,
+    "p75": 197600.0,
+    "max": 520000.0,
+    "method": "Per-posting midpoint of min/max; predicted salaries excluded"
+  },
+  "skills": [
+    {
+      "skill": "Java",
+      "postings": 13,
+      "pct": 13.7,
+      "posting_ids": [
+        "6016542724",
+        "6016540849",
+        "6016539986",
+        "6016470853",
+        "6016412909",
+        "6016186355",
+        "6016543479",
+        "6016542618",
+        "6011402950",
+        "6010157200",
+        "6007604880",
+        "6007091136",
+        "6005245186"
+      ]
+    },
+    {
+      "skill": "AWS",
+      "postings": 13,
+      "pct": 13.7,
+      "posting_ids": [
+        "6016067964",
+        "6016068005",
+        "6016067870",
+        "6016067855",
+        "6016067869",
+        "6016067859",
+        "6016067854",
+        "6016067691",
+        "6016067667",
+        "6016067649",
+        "6010157200",
+        "6005245186",
+        "5994795620"
+      ]
+    },
+    {
+      "skill": "C#",
+      "postings": 11,
+      "pct": 11.6,
+      "posting_ids": [
+        "6015558644",
+        "6008592005",
+        "6008584516",
+        "6007604880",
+        "6003558789",
+        "5998416409",
+        "5998074784",
+        "5996249562",
+        "5996234539",
+        "5996233791",
+        "5994795620"
+      ]
+    },
+    {
+      "skill": "Python",
+      "postings": 6,
+      "pct": 6.3,
+      "posting_ids": [
+        "6016873171",
+        "6016067576",
+        "6016569210",
+        "6016539987",
+        "6010157200",
+        "6001330260"
+      ]
+    },
+    {
+      "skill": "NET",
+      "postings": 6,
+      "pct": 6.3,
+      "posting_ids": [
+        "6008592005",
+        "5998416409",
+        "5996249562",
+        "5996234539",
+        "5996233791",
+        "5994795620"
+      ]
+    },
+    {
+      "skill": "REST APIs",
+      "postings": 5,
+      "pct": 5.3,
+      "posting_ids": [
+        "6016569210",
+        "6008584516",
+        "6008436894",
+        "6007091136",
+        "5994795620"
+      ]
+    },
+    {
+      "skill": "TypeScript",
+      "postings": 5,
+      "pct": 5.3,
+      "posting_ids": [
+        "6016569210",
+        "6012131031",
+        "6007604880",
+        "6001330260",
+        "5994795620"
+      ]
+    },
+    {
+      "skill": "React",
+      "postings": 5,
+      "pct": 5.3,
+      "posting_ids": [
+        "6008592005",
+        "6008436894",
+        "6007604880",
+        "6005245186",
+        "5997834855"
+      ]
+    },
+    {
+      "skill": "Angular",
+      "postings": 5,
+      "pct": 5.3,
+      "posting_ids": [
+        "6007604880",
+        "6007091136",
+        "6003558789",
+        "5996249562",
+        "5996233791"
+      ]
+    },
+    {
+      "skill": "SQL",
+      "postings": 4,
+      "pct": 4.2,
+      "posting_ids": [
+        "6016186355",
+        "6008584516",
+        "6007091136",
+        "5994795620"
+      ]
+    },
+    {
+      "skill": "Spring Boot",
+      "postings": 3,
+      "pct": 3.2,
+      "posting_ids": [
+        "6016542618",
+        "6007091136",
+        "6005245186"
+      ]
+    },
+    {
+      "skill": "Machine Learning",
+      "postings": 2,
+      "pct": 2.1,
+      "posting_ids": [
+        "6016068005",
+        "6016593369"
+      ]
+    },
+    {
+      "skill": "Linux",
+      "postings": 2,
+      "pct": 2.1,
+      "posting_ids": [
+        "6016067572",
+        "6016067577"
+      ]
+    },
+    {
+      "skill": "System Design",
+      "postings": 2,
+      "pct": 2.1,
+      "posting_ids": [
+        "6016569210",
+        "6016542618"
+      ]
+    },
+    {
+      "skill": "SQL Server",
+      "postings": 2,
+      "pct": 2.1,
+      "posting_ids": [
+        "6008584516",
+        "5994795620"
+      ]
+    }
+  ],
+  "seniority": {
+    "distribution": {
+      "Mid/Unspecified": 56,
+      "Lead+": 16,
+      "Senior": 23
+    },
+    "requested_level": null,
+    "requested_level_postings": 0,
+    "requested_level_salary_n": 0,
+    "requested_level_salary_median": null
+  },
+  "analysed_postings": [
+    {
+      "id": "6016873171",
+      "title": "Backend Engineer (Python/FastAPI)",
+      "company": "Turing",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6016873171?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-22T03:27:40+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": 520000.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6016578058",
+      "title": "Senior Staff Engineer, Thermal Design",
+      "company": "Sterling Engineering Inc.",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6016578058?se=NJEhqOP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=4A061E2A55F691ABEDDE77F9F7823170C5619C66",
+      "created": "2026-12-21T23:42:43+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016556905",
+      "title": "Senior Site Reliability Engineer (Sat-Wed, Night Shift)",
+      "company": "Ivanti",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6016556905?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:34:58+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016542724",
+      "title": "Software Engineer 3",
+      "company": "Expert Technology Services",
+      "location": "Dessau, Travis County",
+      "url": "https://www.adzuna.com/details/6016542724?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:26:05+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016540849",
+      "title": "Java Developer",
+      "company": "TechNix LLC",
+      "location": "Dessau, Travis County",
+      "url": "https://www.adzuna.com/details/6016540849?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:25:31+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016539986",
+      "title": "Software Engineer 3",
+      "company": "Zuven technologies Inc",
+      "location": "Dessau, Travis County",
+      "url": "https://www.adzuna.com/details/6016539986?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:25:04+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016470853",
+      "title": "Java Developer",
+      "company": "TechNix LLC",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6016470853?se=NJEhqOP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=B660D3247FDB70E861F93C25DAC4D4596FED47D5",
+      "created": "2026-12-21T20:43:24+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016412909",
+      "title": "Software Engineer - Local Candidates only",
+      "company": "Startekk Inc",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6016412909?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T20:06:33+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016186355",
+      "title": "Java Software Engineer 3",
+      "company": "Prudent Technologies and Consulting",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6016186355?se=NJEhqOP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=21F16B12D39065AD1AC91D16913AB1F66AE42DB9",
+      "created": "2026-12-21T14:32:40+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016099459",
+      "title": "Software Engineer 3",
+      "company": "CCS Global Tech",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6016099459?se=NJEhqOP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=E06480DD1ACA196DC28F0264CB5A538DB67D2ABE",
+      "created": "2026-12-21T12:41:23+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067964",
+      "title": "Robotics Hardware Engineer, Data Center Robotics",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067964?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:50:06+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016068005",
+      "title": "Senior Engineer, SoC HAL",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016068005?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:50:06+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067870",
+      "title": "Infra Quality Engineer, (Infrastructure Reliability & Quality Engineer)",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067870?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:50:05+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067855",
+      "title": "Sr. Software Development Engineer, Trainium Systems",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067855?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:50:05+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067869",
+      "title": "Software Development Engineer, Trainium Systems",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067869?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:50:05+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067946",
+      "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067946?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:50:05+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067859",
+      "title": "Sr. Regional Environmental Engineer, AWS Environmental Team",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067859?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:50:05+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067854",
+      "title": "System Development Engineer, Controls Development Experience",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067854?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:50:05+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067820",
+      "title": "System Development Engineer II, Network Device Lifecycle Management",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067820?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:50:04+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067691",
+      "title": "Software Development Engineer, Specialist AI Tooling, Specialist Technology Team",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067691?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:54+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067667",
+      "title": "Commissioning Engineer, AMER-West ACx",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067667?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:53+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067649",
+      "title": "Senior Hardware Development Engineer, AWS Mainstream Compute",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067649?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:51+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067652",
+      "title": "Sr Hardware Development Engineer, High Performance AI & ML Servers",
+      "company": "Amazon",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067652?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:51+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067572",
+      "title": "Senior Software Development Engineer in Test - Linux Performance",
+      "company": "Akamai Technologies, Inc.",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067572?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:49+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067574",
+      "title": "Software Engineer II",
+      "company": "Akamai Technologies, Inc.",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067574?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:49+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067582",
+      "title": "Software Engineer II (Storage & Virtualization)",
+      "company": "Akamai Technologies, Inc.",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067582?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:49+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067576",
+      "title": "Software Development Engineer in Test II (Python)",
+      "company": "Akamai Technologies, Inc.",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067576?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:49+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067577",
+      "title": "Senior Software Engineer",
+      "company": "Akamai Technologies, Inc.",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067577?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:49+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067580",
+      "title": "Senior Software Engineer (Virtualization)",
+      "company": "Akamai Technologies, Inc.",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067580?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:49+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067570",
+      "title": "Software Engineer",
+      "company": "Akamai Technologies, Inc.",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067570?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:48+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067571",
+      "title": "Software Development Engineer in Test II",
+      "company": "Akamai Technologies, Inc.",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067571?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:48+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016067567",
+      "title": "Senior Software Engineer Lead",
+      "company": "Akamai Technologies, Inc.",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6016067567?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T11:49:48+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016878110",
+      "title": "Gen AI Developer (Korean/English Bilingual)",
+      "company": "SBT Global, Inc.",
+      "location": "Plano, Collin County",
+      "url": "https://www.adzuna.com/details/6016878110?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-22T03:34:55+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016868493",
+      "title": "Senior Software Developer",
+      "company": "Turing",
+      "location": "Haslet, Tarrant County",
+      "url": "https://www.adzuna.com/details/6016868493?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-22T03:11:48+00:00",
+      "level": "Senior",
+      "salary_annual_mid": 520000.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6016844957",
+      "title": "Sr Application Systems Sales Engineer Manager",
+      "company": "On Time Hire",
+      "location": "Mission Bend, Fort Bend County",
+      "url": "https://www.adzuna.com/land/ad/6016844957?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=8E7D082675C8F1612385BDB4B610802475490B79",
+      "created": "2026-12-22T02:49:09+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016842547",
+      "title": "Sr Application Systems Sales Engineer Manager",
+      "company": "On Time Hire",
+      "location": "Jersey Village, Harris County",
+      "url": "https://www.adzuna.com/land/ad/6016842547?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=744DA2A6A56C12C543E67AFC78230712CD5F6EAB",
+      "created": "2026-12-22T02:45:50+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016810293",
+      "title": "Managing Director, Software Engineering",
+      "company": "West Monroe",
+      "location": "Dallas, Texas",
+      "url": "https://www.adzuna.com/details/6016810293?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-22T02:38:05+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": 329000.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6016631845",
+      "title": "Full Stack Engineer",
+      "company": "Turing",
+      "location": "Haslet, Tarrant County",
+      "url": "https://www.adzuna.com/details/6016631845?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-22T00:42:15+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": 520000.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6016613677",
+      "title": "Platform Engineer (Hybrid)",
+      "company": "Wyetech",
+      "location": "San Antonio, Bexar County",
+      "url": "https://www.adzuna.com/details/6016613677?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:54:20+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016597960",
+      "title": "Structural Engineer - Steel, Reinforced concrete, Masonry, Framing",
+      "company": "Talent Search PRO",
+      "location": "Tyler, Smith County",
+      "url": "https://www.adzuna.com/land/ad/6016597960?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=7D1B7A0019AA1A2546DB6CF3AA803FDA78B40695",
+      "created": "2026-12-21T23:48:49+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016594420",
+      "title": "Rendezvous and Proximity Operations Oversight Software Engineer",
+      "company": "MbSolutions Inc",
+      "location": "Houston, Harris County",
+      "url": "https://www.adzuna.com/land/ad/6016594420?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=C911D7B240EAF9A6E90A1DEFA8D2A0BB2B8B7C7D",
+      "created": "2026-12-21T23:47:38+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016593369",
+      "title": "Forward Deployed Engineer (FDE) - GenAI / Agentic AI",
+      "company": "Tiger Analytics Inc.",
+      "location": "Dallas, Texas",
+      "url": "https://www.adzuna.com/land/ad/6016593369?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=02DDAE989AD0F4305F0B53C453C73D5F10E62582",
+      "created": "2026-12-21T23:47:22+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016592063",
+      "title": "Mechanical Design Engineer - Power Generation",
+      "company": "Automationtechies",
+      "location": "Houston, Harris County",
+      "url": "https://www.adzuna.com/land/ad/6016592063?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=8C771B8AC563AB946433A6E318D75BC0A75310C1",
+      "created": "2026-12-21T23:46:58+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016588141",
+      "title": "Sr Application Systems Sales Engineer Manager",
+      "company": "On Time Hire",
+      "location": "Hedwig Village, Harris County",
+      "url": "https://www.adzuna.com/land/ad/6016588141?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=5200B7EE88F84C0BA9F67A34AF40E76BA9427D51",
+      "created": "2026-12-21T23:46:00+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016587948",
+      "title": "Senior Software Engineer",
+      "company": "Lynx Software Technologies, Inc.",
+      "location": "Crestwood, Houston",
+      "url": "https://www.adzuna.com/details/6016587948?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:45:58+00:00",
+      "level": "Senior",
+      "salary_annual_mid": 149300.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6016587337",
+      "title": "Structural Engineer (EIT Required) | Commercial & Industrial | Tyler, TX",
+      "company": "Confidential Recruiting Partners",
+      "location": "Tyler, Smith County",
+      "url": "https://www.adzuna.com/land/ad/6016587337?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=DCB970715081DD344FFB621AAA17FA8F9F2D39F8",
+      "created": "2026-12-21T23:45:54+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016581995",
+      "title": "Mechanical Engineer",
+      "company": "RPT Alliance",
+      "location": "Houston, Harris County",
+      "url": "https://www.adzuna.com/land/ad/6016581995?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=3203FD5E441561DBD631F97DBD0940930C2572F4",
+      "created": "2026-12-21T23:44:05+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016579152",
+      "title": "Senior GNC Engineer",
+      "company": "Skylimit Systems",
+      "location": "Houston, Harris County",
+      "url": "https://www.adzuna.com/land/ad/6016579152?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=CB29CF5E3B18F15079E21E7619F3A90E7143B27A",
+      "created": "2026-12-21T23:43:09+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016579041",
+      "title": "Senior Drainage Project Engineer",
+      "company": "Volkert Inc",
+      "location": "El Paso, El Paso County",
+      "url": "https://www.adzuna.com/land/ad/6016579041?se=Vh-JruP98RGwR-gctU1baw&utm_medium=api&utm_source=c8f3ebed&v=AC3E26D0852E2241592B0803180D46EACB32AF54",
+      "created": "2026-12-21T23:43:04+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016569210",
+      "title": "AI/ML / Python / LangChain / REST Api / TypeScript Engineer",
+      "company": "Tandym",
+      "location": "Fort Worth, Tarrant County",
+      "url": "https://www.adzuna.com/details/6016569210?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:37:11+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": 100360.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6016561154",
+      "title": "Software Engineer- Billing Platform",
+      "company": "T-Mobile USA, Inc.",
+      "location": "Frisco, Collin County",
+      "url": "https://www.adzuna.com/details/6016561154?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:36:25+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016554470",
+      "title": "Naval Architect Engineer II, Senior",
+      "company": "American Bureau of Shipping",
+      "location": "Houston, Harris County",
+      "url": "https://www.adzuna.com/details/6016554470?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:34:11+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016543479",
+      "title": "Software Engineer",
+      "company": "Emcube Technologies Inc",
+      "location": "Texas, US",
+      "url": "https://www.adzuna.com/details/6016543479?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:26:24+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6016542618",
+      "title": "Lead AI Forward Deployed Engineer",
+      "company": "CYNET SYSTEMS",
+      "location": "Irving, Dallas",
+      "url": "https://www.adzuna.com/details/6016542618?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:26:03+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": 130000.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6016540476",
+      "title": "Senior Generative AI Engineer",
+      "company": "AIT Global inc.",
+      "location": "Willowood, Houston",
+      "url": "https://www.adzuna.com/details/6016540476?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:25:18+00:00",
+      "level": "Senior",
+      "salary_annual_mid": 135200.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6016540091",
+      "title": "Senior Gen AI Engineer",
+      "company": "VDart Inc",
+      "location": "Willowood, Houston",
+      "url": "https://www.adzuna.com/details/6016540091?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:25:09+00:00",
+      "level": "Senior",
+      "salary_annual_mid": 150800.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6016539987",
+      "title": "Quick Hire Kafka Automation Engineer at Plano TX",
+      "company": "Okaya Inc",
+      "location": "Murphy, Collin County",
+      "url": "https://www.adzuna.com/details/6016539987?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T23:25:04+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "invalid"
+    },
+    {
+      "id": "6015558644",
+      "title": ".NET Full Stack Developer",
+      "company": "Infosys",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6015558644?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=CD1BE337D5258BA8C1C4E5D4E8CE7A0A74426F36",
+      "created": "2026-12-21T04:21:43+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6015269409",
+      "title": "Senior Full Stack Developer – Healthcare Applications",
+      "company": "Dutech Systems",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6015269409?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T02:09:11+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6012996786",
+      "title": "SAP UX Design SME, Full-Stack Developer",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6012996786?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-20T14:40:44+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6012290401",
+      "title": "HW/SW Interface Software Engineer",
+      "company": "Apple",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6012290401?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-20T06:40:00+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6012146443",
+      "title": "Senior Staff Software Engineer",
+      "company": "Q2 Software",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6012146443?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-20T04:45:34+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6012141416",
+      "title": "Software Engineer",
+      "company": "HP",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6012141416?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-20T04:26:18+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": 133425.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6012131031",
+      "title": "Software Engineer",
+      "company": "Jobot",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6012131031?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=2C1E419BDB757CC2372182DC809532F2BCB10CA1",
+      "created": "2026-12-20T03:59:53+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": 135000.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6011410334",
+      "title": "Software Engineer",
+      "company": "HP Inc.",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6011410334?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-19T11:53:52+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6011402950",
+      "title": "Staff Software Development Engineer - Java",
+      "company": "CVS Health",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6011402950?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-19T11:47:05+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6011088252",
+      "title": "Software Engineer II - Full-stack Developer with Anthropic Experience",
+      "company": "Deloitte",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6011088252?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-19T06:39:53+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6010932373",
+      "title": "Full Stack Engineer - Traffic",
+      "company": "eBay",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6010932373?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=CC2573EFD7BA03D720EC9A3622F910C389CF94BD",
+      "created": "2026-12-19T04:36:02+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": 112200.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6010728175",
+      "title": "Manager, Software Engineering",
+      "company": "We Insure",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6010728175?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-19T01:48:22+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6010157200",
+      "title": "AWS Full Stack Developer (AWS AgentCore, AWS Bedrock , AI Agent, RAG) : Hands on Developer",
+      "company": "K Anand Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6010157200?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=F41F388054594926DA0587EBCCFD24C1B73C0F7B",
+      "created": "2026-12-18T16:05:04+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6008592005",
+      "title": "Senior .NET Software Engineer with React",
+      "company": "EPAM Systems",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6008592005?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-17T11:48:25+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6008588381",
+      "title": "ConvergeCONSUMER - Full-Stack Software Engineer_Products & Platforms",
+      "company": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6008588381?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-17T11:44:35+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6008588016",
+      "title": "Principal Engineer, Healthcare Platform - AI",
+      "company": "CVS Health",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6008588016?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-17T11:44:17+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6008584516",
+      "title": "Senior Platform Developer",
+      "company": "Cognizant",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6008584516?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-17T11:43:06+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6008436894",
+      "title": "Lead React & Node Engineer",
+      "company": "Tektend LLC",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6008436894?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-17T09:14:29+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": 164320.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6007604880",
+      "title": ".Net Full-stack Engineer",
+      "company": "VDart Inc",
+      "location": "Dessau, Travis County",
+      "url": "https://www.adzuna.com/details/6007604880?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-16T23:07:59+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": 122720.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6007091136",
+      "title": "Full Stack Java Developer",
+      "company": "Innosoul inc",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6007091136?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=86684158A2166AA51C6674C9EED60B639ACCE221",
+      "created": "2026-12-16T14:02:46+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6005503430",
+      "title": "W2 Only MERN Stack Software Engineer",
+      "company": "APN Software Services, Inc",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6005503430?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=7BD87C85FF4B87B2471748173512FBC70EEEC168",
+      "created": "2026-12-15T17:56:55+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6005245186",
+      "title": "Full Stack Developer (Java & React.js)",
+      "company": "Apexon",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6005245186?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=1050EE818643805E2A39115D78477936D75BF1B6",
+      "created": "2026-12-15T11:23:50+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6003558789",
+      "title": ".NET Full stack Developer with Angular",
+      "company": "Infosys",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6003558789?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=13504AC4E423405A338A97B5478D62B5A28ADBE9",
+      "created": "2026-12-14T05:33:13+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "6001330260",
+      "title": "Senior Full-Stack AI Product Engineer",
+      "company": "Zipporin",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6001330260?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-12T09:19:39+00:00",
+      "level": "Senior",
+      "salary_annual_mid": 197600.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6000673483",
+      "title": "Senior Software Engineer I, Product Partnerships",
+      "company": "Braze",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6000673483?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-12T01:00:20+00:00",
+      "level": "Senior",
+      "salary_annual_mid": 189000.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "5999928819",
+      "title": "Senior Application Software Engineer",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5999928819?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-11T11:53:39+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5998416409",
+      "title": ".Net Developer",
+      "company": "Apex Systems",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5998416409?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=5370FEEF7859AA7E504932D8317FDF52CA1A2CB2",
+      "created": "2026-12-10T15:39:58+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5998074784",
+      "title": ".Net Full Stack Developer",
+      "company": "Charles Schwab",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5998074784?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-10T11:41:52+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5997954687",
+      "title": "Senior Full-Stack AI Product Engineer",
+      "company": "Zipporin",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5997954687?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-10T09:19:36+00:00",
+      "level": "Senior",
+      "salary_annual_mid": 197600.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "5997834855",
+      "title": "UI Engineer",
+      "company": "Systems Integration Solutions",
+      "location": "Balcones, Travis County",
+      "url": "https://www.adzuna.com/details/5997834855?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-10T07:55:44+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5996250675",
+      "title": "Cyber Forward Deployed Engineer/ Architect",
+      "company": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5996250675?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-09T11:42:14+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5996249562",
+      "title": ".Net Angular Fullstack Engineer",
+      "company": "Charles Schwab",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5996249562?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-09T11:41:21+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5996234539",
+      "title": "Senior Full Stack .NET Engineer, Team Lead Advisor Services Technology",
+      "company": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5996234539?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=2B096D7D689460EE90E7AC930808FA9C905F96F5",
+      "created": "2026-12-09T11:11:36+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5996233791",
+      "title": "Full Stack .NET/Angular Developer",
+      "company": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5996233791?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=702571A9E34BE18D77485B74CE525E7DD6F92C69",
+      "created": "2026-12-09T11:11:00+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5995635029",
+      "title": "Platform Engineering Coach (Army Software Factory)",
+      "company": "Akima, LLC",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5995635029?se=0lRIseP98RGyMagwGNGV9w&utm_medium=api&utm_source=c8f3ebed&v=6ED96B71368F8D2DCB3CB667BB3F7A05F3E97590",
+      "created": "2026-12-09T01:36:04+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5994796870",
+      "title": "Platform Engineering Coach (Army Software Factory)",
+      "company": "NANA Regional Corporation",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5994796870?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-08T11:48:39+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5994795620",
+      "title": "Senior Full Stack Software Engineer",
+      "company": "Maximus",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5994795620?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-08T11:47:36+00:00",
+      "level": "Senior",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    },
+    {
+      "id": "5992482874",
+      "title": "Advanced Development and Autonomy Software Lead",
+      "company": "York Spaces Systems",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5992482874?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-06T10:02:53+00:00",
+      "level": "Lead+",
+      "salary_annual_mid": null,
+      "salary_status": "predicted"
+    }
+  ],
+  "run_notes": {
+    "questions_asked": [
+      "What specific discipline or function of engineering are you looking for, such as Software, Mechanical, or Civil?"
+    ],
+    "answers_given": [
+      "Software Engineer"
+    ],
+    "search_plan": {
+      "title_variants": [
+        "Software Engineer",
+        "Software Developer",
+        "Software Programmer",
+        "Application Developer",
+        "Back End Developer",
+        "Full Stack Developer"
+      ],
+      "title_match_terms": [
+        "software",
+        "developer",
+        "engineer",
+        "programmer"
+      ],
+      "exclude_title_terms": [
+        "intern",
+        "internship",
+        "co-op",
+        "junior",
+        "entry"
+      ],
+      "locations": [
+        "Texas, US",
+        "Austin, TX",
+        "Dallas, TX"
+      ],
+      "max_days_old": 60,
+      "target_postings": 30
+    },
+    "search_rounds": 2,
+    "postings_collected_raw": 150,
+    "duplicates_removed": 10,
+    "postings_relevant": 95,
+    "postings_analysed": 95,
+    "batches": 3,
+    "assumptions": [
+      "Assumed full-time employment",
+      "Assumed no specific remote/onsite preference needed for search",
+      "2 Adzuna page(s) in round 1 came from a local cache (at most 24 h old), so the newest postings may be missing.",
+      "2 Adzuna page(s) in round 2 came from a local cache (at most 24 h old), so the newest postings may be missing."
+    ],
+    "limitations": [
+      "All pay figures are annual amounts in the local market currency (USD); no currency conversion is applied (no defensible exchange-rate basis).",
+      "Postings measure employer demand, not candidate supply: the outlook is directional.",
+      "Adzuna descriptions are truncated snippets, so skill percentages are lower bounds.",
+      "Adzuna sample may not cover every employer or board.",
+      "77 postings carried Adzuna-*predicted* salaries, excluded from pay statistics.",
+      "1 postings had inconsistent salary data and were excluded."
+    ],
+    "errors": [],
+    "rejected_title_examples": [
+      "Data Validation Lead",
+      "Regional Test Manager",
+      "Omni Cloud Strategy & Advisory Manager",
+      "Lead Construction Project Manager",
+      "Technical Project Manager - Remote"
+    ]
+  }
+}

@@ -1,0 +1,697 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "expected_salary": null,
+  "generated_at": "2026-12-22T08:42:25+00:00",
+  "data_source": "Adzuna Jobs API (live postings)",
+  "summary": "The Bangalore market features 19 relevant postings across 19 employers with a favourable outlook. Salary data from 1 posting shows a median of ₹19.5 LPA, with SQL being the top skill at 15.8%.",
+  "insights": [
+    {
+      "kind": "volume",
+      "finding": "19 relevant postings from 19 employers in the last 90 days.",
+      "confidence": "Medium",
+      "evidence_count": 19,
+      "evidence": [
+        {
+          "posting_id": "6016481029",
+          "title": "Data Analyst",
+          "company": "AECOM",
+          "url": "https://www.adzuna.in/details/6016481029?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016225749",
+          "title": "Data Analyst, Risk Data Strategy",
+          "company": "Standard Chartered India",
+          "url": "https://www.adzuna.in/details/6016225749?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016084792",
+          "title": "Data Analyst",
+          "company": "Intrado Ec India",
+          "url": "https://www.adzuna.in/details/6016084792?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6015849824",
+          "title": "Data analyst",
+          "company": "R-Insights Research Company",
+          "url": "https://www.adzuna.in/details/6015849824?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6015298521",
+          "title": "Data Analyst 4",
+          "company": "Comcast",
+          "url": "https://www.adzuna.in/details/6015298521?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "19 relevant postings (10-29)"
+    },
+    {
+      "kind": "employers",
+      "finding": "Top hiring employers: AECOM (1), Standard Chartered India (1), Intrado Ec India (1); the top 3 account for 16% of relevant postings.",
+      "confidence": "Medium",
+      "evidence_count": 3,
+      "evidence": [
+        {
+          "posting_id": "6016481029",
+          "title": "Data Analyst",
+          "company": "AECOM",
+          "url": "https://www.adzuna.in/details/6016481029?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016225749",
+          "title": "Data Analyst, Risk Data Strategy",
+          "company": "Standard Chartered India",
+          "url": "https://www.adzuna.in/details/6016225749?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016084792",
+          "title": "Data Analyst",
+          "company": "Intrado Ec India",
+          "url": "https://www.adzuna.in/details/6016084792?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "19 relevant postings (10-29)"
+    },
+    {
+      "kind": "recency",
+      "finding": "15 of 19 postings (79%) were posted in the last 14 days; median posting age is 3.4 days.",
+      "confidence": "Medium",
+      "evidence_count": 15,
+      "evidence": [
+        {
+          "posting_id": "6016481029",
+          "title": "Data Analyst",
+          "company": "AECOM",
+          "url": "https://www.adzuna.in/details/6016481029?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016225749",
+          "title": "Data Analyst, Risk Data Strategy",
+          "company": "Standard Chartered India",
+          "url": "https://www.adzuna.in/details/6016225749?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6016084792",
+          "title": "Data Analyst",
+          "company": "Intrado Ec India",
+          "url": "https://www.adzuna.in/details/6016084792?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6015849824",
+          "title": "Data analyst",
+          "company": "R-Insights Research Company",
+          "url": "https://www.adzuna.in/details/6015849824?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6015298521",
+          "title": "Data Analyst 4",
+          "company": "Comcast",
+          "url": "https://www.adzuna.in/details/6015298521?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "19 relevant postings (10-29)"
+    },
+    {
+      "kind": "salary",
+      "finding": "Salary evidence is insufficient: only 1 of 19 postings carry usable (non-predicted) pay (0 predicted salaries excluded).",
+      "confidence": "Low",
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "posting_id": "6010058487",
+          "title": "Data Analyst",
+          "company": "Acme Services Private Limited",
+          "url": "https://www.adzuna.in/details/6010058487?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "only 1 postings with usable salary (<3): salary evidence is effectively unavailable"
+    },
+    {
+      "kind": "skill",
+      "finding": "SQL is requested in 15.8% of relevant postings (3 of 19).",
+      "confidence": "Medium",
+      "evidence_count": 3,
+      "evidence": [
+        {
+          "posting_id": "6010763147",
+          "title": "Data Analyst - SAS and SQL",
+          "company": "Citigroup",
+          "url": "https://www.adzuna.in/details/6010763147?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6010058487",
+          "title": "Data Analyst",
+          "company": "Acme Services Private Limited",
+          "url": "https://www.adzuna.in/details/6010058487?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6009335734",
+          "title": "Junior Data Analyst - INTL India",
+          "company": "Insight Global",
+          "url": "https://www.adzuna.in/details/6009335734?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "3 of 19 postings (sample >=10, >=3 mentions)"
+    },
+    {
+      "kind": "skill",
+      "finding": "Power BI is requested in 10.5% of relevant postings (2 of 19).",
+      "confidence": "Low",
+      "evidence_count": 2,
+      "evidence": [
+        {
+          "posting_id": "6009336815",
+          "title": "Data Analyst",
+          "company": "Veralto",
+          "url": "https://www.adzuna.in/details/6009336815?utm_medium=api&utm_source=c8f3ebed"
+        },
+        {
+          "posting_id": "6000805095",
+          "title": "Data Analyst - Databricks & Power BI",
+          "company": "Kyndryl",
+          "url": "https://www.adzuna.in/details/6000805095?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "2 of 19 postings: sample or mention count too small"
+    },
+    {
+      "kind": "skill",
+      "finding": "SAS is requested in 5.3% of relevant postings (1 of 19).",
+      "confidence": "Low",
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "posting_id": "6010763147",
+          "title": "Data Analyst - SAS and SQL",
+          "company": "Citigroup",
+          "url": "https://www.adzuna.in/details/6010763147?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "1 of 19 postings: sample or mention count too small"
+    },
+    {
+      "kind": "skill",
+      "finding": "Python is requested in 5.3% of relevant postings (1 of 19).",
+      "confidence": "Low",
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "posting_id": "6010058487",
+          "title": "Data Analyst",
+          "company": "Acme Services Private Limited",
+          "url": "https://www.adzuna.in/details/6010058487?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "1 of 19 postings: sample or mention count too small"
+    },
+    {
+      "kind": "skill",
+      "finding": "ETL is requested in 5.3% of relevant postings (1 of 19).",
+      "confidence": "Low",
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "posting_id": "6010058487",
+          "title": "Data Analyst",
+          "company": "Acme Services Private Limited",
+          "url": "https://www.adzuna.in/details/6010058487?utm_medium=api&utm_source=c8f3ebed"
+        }
+      ],
+      "reasoning": "1 of 19 postings: sample or mention count too small"
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_min": null,
+    "salary_max": null,
+    "currency": "INR",
+    "salary_period": "annual",
+    "salary_note": "Not enough comparable salary data to recommend a band.",
+    "top_skills": [
+      "SQL",
+      "Power BI",
+      "SAS",
+      "Python",
+      "ETL",
+      "Redshift",
+      "AWS Redshift",
+      "AWS"
+    ]
+  },
+  "hiring_outlook": {
+    "classification": "Favourable",
+    "reason": "Favourable: 19 employers hiring (+1) (directional: postings measure employer demand, not candidate supply)",
+    "signals": [
+      "19 employers hiring (+1)"
+    ]
+  },
+  "demand": {
+    "relevant_postings": 19,
+    "unique_employers": 19,
+    "top_employers": [
+      [
+        "AECOM",
+        1
+      ],
+      [
+        "Standard Chartered India",
+        1
+      ],
+      [
+        "Intrado Ec India",
+        1
+      ],
+      [
+        "R-Insights Research Company",
+        1
+      ],
+      [
+        "Comcast",
+        1
+      ]
+    ],
+    "median_age_days": 3.4,
+    "posted_last_7_days": 14,
+    "posted_last_14_days": 15
+  },
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "postings_with_valid_salary": 1,
+    "postings_with_predicted_salary_excluded": 0,
+    "postings_with_invalid_salary_excluded": 0,
+    "disclosure_rate_pct": 5.3,
+    "min": 1950000.0,
+    "p25": 1950000.0,
+    "median": 1950000.0,
+    "p75": 1950000.0,
+    "max": 1950000.0,
+    "method": "Per-posting midpoint of min/max; predicted salaries excluded"
+  },
+  "skills": [
+    {
+      "skill": "SQL",
+      "postings": 3,
+      "pct": 15.8,
+      "posting_ids": [
+        "6010763147",
+        "6010058487",
+        "6009335734"
+      ]
+    },
+    {
+      "skill": "Power BI",
+      "postings": 2,
+      "pct": 10.5,
+      "posting_ids": [
+        "6009336815",
+        "6000805095"
+      ]
+    },
+    {
+      "skill": "SAS",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "6010763147"
+      ]
+    },
+    {
+      "skill": "Python",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "6010058487"
+      ]
+    },
+    {
+      "skill": "ETL",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "6010058487"
+      ]
+    },
+    {
+      "skill": "Redshift",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "6009335734"
+      ]
+    },
+    {
+      "skill": "AWS Redshift",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "6009335734"
+      ]
+    },
+    {
+      "skill": "AWS",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "6009335734"
+      ]
+    },
+    {
+      "skill": "GCP",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "6006005883"
+      ]
+    },
+    {
+      "skill": "Statistics",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "6000805095"
+      ]
+    },
+    {
+      "skill": "Databricks",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "6000805095"
+      ]
+    },
+    {
+      "skill": "BigQuery",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "5991321419"
+      ]
+    },
+    {
+      "skill": "Looker",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "5991321419"
+      ]
+    },
+    {
+      "skill": "Google BigQuery",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "5991321419"
+      ]
+    },
+    {
+      "skill": "Google Looker Studio",
+      "postings": 1,
+      "pct": 5.3,
+      "posting_ids": [
+        "5991321419"
+      ]
+    }
+  ],
+  "seniority": {
+    "distribution": {
+      "Mid/Unspecified": 18,
+      "Junior": 1
+    },
+    "requested_level": null,
+    "requested_level_postings": 0,
+    "requested_level_salary_n": 0,
+    "requested_level_salary_median": null
+  },
+  "analysed_postings": [
+    {
+      "id": "6016481029",
+      "title": "Data Analyst",
+      "company": "AECOM",
+      "location": "Ahmedabad, Gujarat",
+      "url": "https://www.adzuna.in/details/6016481029?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-22T07:46:09+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6016225749",
+      "title": "Data Analyst, Risk Data Strategy",
+      "company": "Standard Chartered India",
+      "location": "Chennai, Tamil Nadu",
+      "url": "https://www.adzuna.in/details/6016225749?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-22T01:54:19+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6016084792",
+      "title": "Data Analyst",
+      "company": "Intrado Ec India",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6016084792?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T22:44:49+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6015849824",
+      "title": "Data analyst",
+      "company": "R-Insights Research Company",
+      "location": "Ajmer, Rajasthan",
+      "url": "https://www.adzuna.in/details/6015849824?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T18:25:31+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6015298521",
+      "title": "Data Analyst 4",
+      "company": "Comcast",
+      "location": "Chennai, Tamil Nadu",
+      "url": "https://www.adzuna.in/details/6015298521?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-21T12:52:15+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6012628143",
+      "title": "Reference Data Analyst",
+      "company": "JPMorganChase",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6012628143?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-20T22:33:29+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6010940066",
+      "title": "Online Researcher & Data Analyst",
+      "company": "Bramwell Business Services Ltd",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6010940066?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-19T15:17:28+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6010763147",
+      "title": "Data Analyst - SAS and SQL",
+      "company": "Citigroup",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6010763147?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-19T12:48:46+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6010058487",
+      "title": "Data Analyst",
+      "company": "Acme Services Private Limited",
+      "location": "Richmond Town, Bangalore",
+      "url": "https://www.adzuna.in/details/6010058487?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-19T00:32:11+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": 1950000.0,
+      "salary_status": "valid"
+    },
+    {
+      "id": "6009980743",
+      "title": "Data Analyst-IDI",
+      "company": "Sattva Consulting",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6009980743?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-18T22:39:12+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6009947762",
+      "title": "Data Analyst 3",
+      "company": "Amadeus",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6009947762?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-18T22:14:22+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6009336815",
+      "title": "Data Analyst",
+      "company": "Veralto",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6009336815?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-18T12:50:56+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6009335734",
+      "title": "Junior Data Analyst - INTL India",
+      "company": "Insight Global",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6009335734?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-18T12:49:03+00:00",
+      "level": "Junior",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "5990725079",
+      "title": "Business Analyst, Global Solutions & Risk Compliance (GSRC)",
+      "company": "Amazon",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/5990725079?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-05T12:41:44+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "5953983084",
+      "title": "Data Analyst / Business Intelligence Developer",
+      "company": "PrimeTalentBridge",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/5953983084?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-11-05T13:33:33+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6006005883",
+      "title": "Data Analytics Sales Specialist, Google Cloud",
+      "company": "Google",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6006005883?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-16T12:47:17+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "6000805095",
+      "title": "Data Analyst - Databricks & Power BI",
+      "company": "Kyndryl",
+      "location": "Chennai, Tamil Nadu",
+      "url": "https://www.adzuna.in/details/6000805095?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-12T12:46:17+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "5991321419",
+      "title": "Data Scientist / Data Analytics Specialist",
+      "company": "Topcoder",
+      "location": "Noida, Ghaziabad",
+      "url": "https://www.adzuna.in/details/5991321419?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-05T22:12:55+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    },
+    {
+      "id": "5985301223",
+      "title": "Data Analytics Specialist",
+      "company": "Learntastic",
+      "location": "India",
+      "url": "https://www.adzuna.in/details/5985301223?utm_medium=api&utm_source=c8f3ebed",
+      "created": "2026-12-02T02:19:02+00:00",
+      "level": "Mid/Unspecified",
+      "salary_annual_mid": null,
+      "salary_status": "missing"
+    }
+  ],
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "search_plan": {
+      "title_variants": [
+        "Data Analyst",
+        "Business Data Analyst",
+        "Data Analytics Specialist",
+        "Data Insight Analyst",
+        "BI Analyst"
+      ],
+      "title_match_terms": [
+        "data analyst",
+        "data analytics",
+        "business analyst",
+        "insight analyst",
+        "bi analyst"
+      ],
+      "exclude_title_terms": [
+        "intern",
+        "internship",
+        "trainee",
+        "senior",
+        "lead",
+        "manager"
+      ],
+      "locations": [
+        "Bangalore",
+        "Karnataka, India",
+        "India"
+      ],
+      "max_days_old": 90,
+      "target_postings": 30
+    },
+    "search_rounds": 3,
+    "postings_collected_raw": 155,
+    "duplicates_removed": 27,
+    "postings_relevant": 19,
+    "postings_analysed": 19,
+    "batches": 1,
+    "assumptions": [
+      "Location is Bangalore, India",
+      "Open to all seniority levels since none was specified"
+    ],
+    "limitations": [
+      "All pay figures are annual amounts in the local market currency (INR); no currency conversion is applied (no defensible exchange-rate basis).",
+      "Postings measure employer demand, not candidate supply: the outlook is directional.",
+      "Adzuna descriptions are truncated snippets, so skill percentages are lower bounds.",
+      "Adzuna sample may not cover every employer or board.",
+      "Only 19 relevant postings after 3 search round(s) (target 30); treat findings as thinner evidence."
+    ],
+    "errors": [],
+    "rejected_title_examples": [
+      "Senior Data Analyst",
+      "Sales Specialist, Google Workspace Hybrid and Expansion",
+      "Custom Software Engineer",
+      "Specialist, Technical Support Analyst(engineering)",
+      "Principal Software Engineer - Data"
+    ]
+  }
+}

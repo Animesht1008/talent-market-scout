@@ -1,0 +1,60 @@
+{
+  "questions_asked": [],
+  "answers_given": [],
+  "search_plan": {
+    "title_variants": [
+      "Data Analyst",
+      "Business Data Analyst",
+      "Data Analytics Specialist",
+      "Data Insight Analyst",
+      "BI Analyst"
+    ],
+    "title_match_terms": [
+      "data analyst",
+      "data analytics",
+      "business analyst",
+      "insight analyst",
+      "bi analyst"
+    ],
+    "exclude_title_terms": [
+      "intern",
+      "internship",
+      "trainee",
+      "senior",
+      "lead",
+      "manager"
+    ],
+    "locations": [
+      "Bangalore",
+      "Karnataka, India",
+      "India"
+    ],
+    "max_days_old": 90,
+    "target_postings": 30
+  },
+  "search_rounds": 3,
+  "postings_collected_raw": 155,
+  "duplicates_removed": 27,
+  "postings_relevant": 19,
+  "postings_analysed": 19,
+  "batches": 1,
+  "assumptions": [
+    "Location is Bangalore, India",
+    "Open to all seniority levels since none was specified"
+  ],
+  "limitations": [
+    "All pay figures are annual amounts in the local market currency (INR); no currency conversion is applied (no defensible exchange-rate basis).",
+    "Postings measure employer demand, not candidate supply: the outlook is directional.",
+    "Adzuna descriptions are truncated snippets, so skill percentages are lower bounds.",
+    "Adzuna sample may not cover every employer or board.",
+    "Only 19 relevant postings after 3 search round(s) (target 30); treat findings as thinner evidence."
+  ],
+  "errors": [],
+  "rejected_title_examples": [
+    "Senior Data Analyst",
+    "Sales Specialist, Google Workspace Hybrid and Expansion",
+    "Custom Software Engineer",
+    "Specialist, Technical Support Analyst(engineering)",
+    "Principal Software Engineer - Data"
+  ]
+}

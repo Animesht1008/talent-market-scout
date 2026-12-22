@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.lock.txt
+      - name: "Install the exact tested versions"
+        run: pip install -r backend/requirements.lock.txt
+      - name: "Unit tests (offline, fake LLM and fake HTTP, no secrets needed)"
+        working-directory: backend
+        run: python -m pytest -q
+      - name: "Both required sample runs must exist, be correct and be fully traceable"
+        working-directory: backend
+        run: python evals/check_samples.py ../samples

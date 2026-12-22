@@ -1,0 +1,14 @@
+{
+  "adzuna": {
+    "live": 0,
+    "cached": 4
+  },
+  "llm": {
+    "live": 0,
+    "cached": 8
+  },
+  "agent": {
+    "live": 0,
+    "cached": 6
+  }
+}

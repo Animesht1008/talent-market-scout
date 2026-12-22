@@ -1,0 +1,149 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Talent Market Scout</title><meta name="description" content="AI talent-market intelligence from live job postings.">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--fg:#14182a;--mut:#667085;--bd:#e4e8f1;--ac:#4f46e5;--ac2:#7c3aed;--ok:#12b76a;--wn:#f79009;--er:#f04438;--sh:0 1px 2px #1018280f,0 4px 16px #10182810}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1020;--card:#151a30;--fg:#eceffa;--mut:#9aa3c0;--bd:#262d4a;--ac:#818cf8;--ac2:#a78bfa;--sh:0 1px 2px #0006}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(120deg,var(--ac),var(--ac2));color:#fff;padding:28px 20px 64px}
+.w{max-width:1040px;margin:0 auto;padding:0 16px}header .w{padding:0}
+h1{margin:0;font-size:26px;letter-spacing:-.02em}header p{margin:4px 0 0;opacity:.85}
+main{margin-top:-44px;padding-bottom:48px}.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;box-shadow:var(--sh);padding:20px;margin-bottom:16px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:0 0 12px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+label{font-size:12px;font-weight:600;color:var(--mut);display:block}input,select,textarea{width:100%;margin-top:4px;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);border-color:transparent}
+.btn{border:0;border-radius:10px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer;background:linear-gradient(120deg,var(--ac),var(--ac2));color:#fff}.btn.s{background:var(--bg);color:var(--fg);border:1px solid var(--bd)}.btn:disabled{opacity:.5}
+.chip{display:inline-block;padding:4px 10px;border:1px solid var(--bd);border-radius:99px;font-size:12px;cursor:pointer;margin:8px 6px 0 0;color:var(--mut);background:var(--card)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}.sw{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut);font-weight:500}.sw input{width:auto;margin:0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.st{padding:10px;border:1px solid var(--bd);border-radius:10px;font-size:13px;color:var(--mut)}
+.st.on{border-color:var(--ac);color:var(--fg);animation:p 1.2s infinite}.st.done{color:var(--fg);background:#12b76a14;border-color:#12b76a55}@keyframes p{50%{box-shadow:0 0 0 4px #4f46e533}}
+.log{font-size:12px;color:var(--mut);margin-top:10px;max-height:110px;overflow:auto}.kpi b{display:block;font-size:28px;letter-spacing:-.02em}.kpi span{color:var(--mut);font-size:13px}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700;color:#fff}.High,.Favourable{background:var(--ok)}.Medium,.Competitive{background:var(--wn)}.Low,.Hard{background:var(--er)}
+.bar{height:8px;border-radius:9px;background:var(--bd);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--ac2))}
+.br{display:grid;grid-template-columns:110px 1fr 50px;gap:10px;align-items:center;font-size:13px;margin:7px 0}.br em{font-style:normal;text-align:right;color:var(--mut)}
+.rng{position:relative;height:14px;background:var(--bd);border-radius:9px;margin:34px 0 8px}.rng i{position:absolute;top:0;height:100%;background:linear-gradient(90deg,var(--ac),var(--ac2));border-radius:9px}.rng u{position:absolute;top:-4px;width:3px;height:22px;background:var(--fg);border-radius:2px}
+.rl{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}details{border-top:1px solid var(--bd);padding:10px 0}summary{cursor:pointer;font-weight:500}small{color:var(--mut)}a{color:var(--ac)}
+.views{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 14px}.views .btn{padding:7px 14px;font-size:13px}.views small{flex:1 1 220px}
+.hide{display:none}.ban{background:#f7900918;border:1px solid var(--wn);border-radius:10px;padding:8px 12px;font-size:13px;margin-bottom:12px}.err{border-color:var(--er)}
+aside{position:fixed;inset:0 auto 0 0;width:210px;background:linear-gradient(180deg,#0f1535,#1b1f4b);color:#c9cdf5;padding:22px 14px;display:flex;flex-direction:column;gap:6px;z-index:5}
+aside b{color:#fff;font-size:16px;margin:0 8px 18px}aside a{color:#c9cdf5;text-decoration:none;padding:10px 12px;border-radius:10px;font-size:14px;cursor:pointer}
+aside a:hover,aside a.on{background:linear-gradient(120deg,var(--ac),var(--ac2));color:#fff}aside small{margin-top:auto;color:#8e94c9;padding:0 8px;font-size:12px}
+body{padding-left:210px}@media(max-width:860px){aside{display:none}body{padding-left:0}}
+.card.kpi{display:flex;justify-content:space-between;align-items:center}.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:#4f46e51f}
+.ring{width:52px;height:52px;border-radius:50%;display:grid;place-items:center}.ring i{width:38px;height:38px;border-radius:50%;background:var(--card);display:grid;place-items:center;font:700 11px system-ui}
+</style></head><body>
+<aside><b>◆ Talent Scout</b><a class="on" onclick="scrollTo({top:0,behavior:'smooth'})">New analysis</a><a id="sl" class="hide" onclick="setView('live')">Your latest result</a><a onclick="sample()">Sample report</a><a onclick="dl('json')">Download JSON</a><a id="so" class="hide" onclick="signout()">Sign out</a><small>Every number traces back to real job postings.</small></aside>
+<header><div class="w"><h1>◆ Talent Market Scout</h1><p>Evidence-backed hiring intelligence from live job postings</p></div></header>
+<main class="w">
+<datalist id="roles"><option value="Data Analyst"><option value="Data Scientist"><option value="Data Engineer"><option value="Software Engineer"><option value="Senior Backend Engineer"><option value="Frontend Developer"><option value="Full Stack Developer"><option value="DevOps Engineer"><option value="Machine Learning Engineer"><option value="Product Manager"><option value="Business Analyst"><option value="QA Engineer"><option value="Cloud Architect"><option value="Mobile App Developer"><option value="UI/UX Designer"><option value="Project Manager"><option value="HR Manager"><option value="Digital Marketing Manager"><option value="Accountant"><option value="Civil Engineer"><option value="Mechanical Engineer"><option value="Nurse"><option value="Sales Executive"><option value="Customer Success Manager"></datalist><datalist id="locs"><option value="Bangalore"><option value="Mumbai"><option value="Delhi"><option value="Hyderabad"><option value="Pune"><option value="Chennai"><option value="Gurgaon"><option value="Noida"><option value="Kolkata"><option value="Ahmedabad"><option value="Bhopal"><option value="Indore"><option value="India"><option value="Texas"><option value="Austin, Texas"><option value="Dallas, Texas"><option value="California"><option value="San Francisco"><option value="New York"><option value="Seattle"><option value="Boston"><option value="Chicago"><option value="London"><option value="Toronto"><option value="Singapore"><option value="Sydney"></datalist><section class="card hide" id="lock"><h2>Access required</h2><p>This deployment is protected. Enter the access code you were given.</p><div class="row"><input id="ac" type="password" placeholder="Access code" style="max-width:280px" onkeydown="event.key==='Enter'&&unlock()"><button class="btn" onclick="unlock()">Unlock</button></div></section>
+<section class="card" id="form"><h2>New market research</h2>
+<div class="g2"><div><label>Job role<input id="role" list="roles" value="" placeholder="e.g. Software Engineer, Data Analyst, Nurse" autocomplete="off"></label></div><div><label>Location<input id="loc" list="locs" value="" placeholder="e.g. Bangalore, Texas, London" autocomplete="off"></label></div>
+<div><label>Experience (optional)<input id="sen" placeholder="e.g. senior, 5+ years"></label></div>
+<div><label>Work mode<select id="wm"><option>Any</option><option>Remote</option><option>Hybrid</option><option>On-site</option></select></label></div>
+<div><label>Expected salary (optional)<input id="cur" placeholder="e.g. 12 LPA, 120k or 1200000 per year"><small>Annual pay in the local market currency (e.g. INR for India). No currency conversion.</small></label></div></div>
+<div class="row"><button class="btn" id="go" onclick="run()">Run analysis</button><button class="btn s" onclick="sample()">View sample report</button>
+<label class="sw"><input type="checkbox" id="rev"> Let me review the search plan first</label><label class="sw" title="Normally repeated requests reuse saved results to save tokens and Adzuna calls"><input type="checkbox" id="fresh"> Fetch fresh data (ignore saved results; uses more tokens)</label></div>
+<span class="chip" onclick="ex('Data Analyst','Bangalore')">Data Analyst · Bangalore</span><span class="chip" onclick="ex('Engineer','Texas')">Engineer · Texas (asks questions)</span><span class="chip" onclick="ex('Senior Backend Engineer','Bangalore','senior')">Senior Backend · Bangalore</span></section>
+<section class="card hide" id="prog"><h2>Agent activity</h2><div class="steps" id="steps"></div><div class="log" id="log"></div></section>
+<section class="card hide" id="pause"></section><section class="card err hide" id="err"></section><div id="views" class="views hide"></div><div id="rep" class="hide"></div><div id="smp" class="hide"></div>
+</main>
+<script>
+const $=i=>document.getElementById(i),h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),safe=u=>/^https?:\/\//.test(u||'')?u:'#';
+const STEPS=[['validate_request','Validate request'],['plan_search','Plan search'],['search_round','Fetch postings'],['process_postings','Clean & dedupe'],['analyse_batch','Extract skills'],['aggregate','Compute stats'],['evaluate_evidence','Score evidence'],['write_brief','Write brief']];
+let tid=null,live=null,smp=null,view='live',smpCache={},code=sessionStorage.getItem('ac')||'';const H=()=>({'Content-Type':'application/json','X-Access-Code':code});
+const money=(v,c)=>v==null?'n/a':c==='INR'?'₹'+(v/1e5).toFixed(1)+' LPA':(c?c+' ':'')+Math.round(v).toLocaleString();
+function show(id,on=true){$(id).classList.toggle('hide',!on)}
+function persist(){try{sessionStorage.setItem('live',JSON.stringify(live))}catch(e){}}
+function restore(){try{const t=sessionStorage.getItem('live');live=t?JSON.parse(t):null;if(live)draw('rep',live,false)}catch(e){live=null}}
+function clearLive(){live=null;try{sessionStorage.removeItem('live')}catch(e){}show('rep',false);setView(smp?'sample':'none')}
+function setView(v,quiet){view=v;show('rep',v==='live'&&!!live);show('smp',v==='sample'&&!!smp);show('sl',!!live);show('views',!!live||!!smp);
+ $('views').innerHTML=`<button class="btn ${v==='live'?'':'s'}" ${live?'':'disabled'} onclick="setView('live')">Your analysis</button><button class="btn ${v==='sample'?'':'s'}" onclick="sample()">Sample report</button>${live?'<button class="btn s" onclick="clearLive()">Clear saved result</button>':''}<small>${live?'Your result is kept on this page, so viewing the sample never re-runs the model.':''}</small>`;
+ const t=v==='live'?'rep':v==='sample'?'smp':null;if(!quiet&&t&&!$(t).classList.contains('hide'))$(t).scrollIntoView({behavior:'smooth'})}
+function ex(r,l,s){$('role').value=r;$('loc').value=l;$('sen').value=s||''}
+function steps(done=[]){const a=STEPS.findIndex(s=>!done.includes(s[0]));$('steps').innerHTML=STEPS.map((s,i)=>`<div class="st ${done.includes(s[0])?'done':i===a?'on':''}">${done.includes(s[0])?'✓':i===a?'●':'○'} ${s[1]}</div>`).join('')}
+async function stream(url,body){show('err',false);show('pause',false);show('prog');setView('run');$('log').textContent='';const done=[];steps(done);$('go').disabled=true;
+ try{const r=await fetch(url,{method:'POST',headers:H(),body:JSON.stringify(body)});
+  if(r.status===401){lock(true);throw new Error('Access code required or incorrect.')}
+  if(!r.ok){let d={};try{d=await r.json()}catch(e){}throw new Error(d.detail||'Request failed ('+r.status+')')}
+  const rd=r.body.getReader(),dec=new TextDecoder();let buf='';
+  for(;;){const{value,done:dn}=await rd.read();if(dn)break;buf+=dec.decode(value,{stream:true});let k;
+   while((k=buf.indexOf('\n'))>=0){const line=buf.slice(0,k).trim();buf=buf.slice(k+1);if(line)ev(JSON.parse(line),done)}}
+ }catch(e){fail(e.message)}$('go').disabled=false}
+function ev(e,done){if(e.type==='progress'){done.push(e.node);steps(done);if(e.detail)$('log').innerHTML+=`<div>${h(e.node)}: ${h(e.detail)}</div>`;$('log').scrollTop=1e5}
+ else if(e.type==='error')fail(e.detail);else if(e.type==='result'){tid=e.thread_id;if(e.status==='needs_input')ask(e.interrupt);else if(e.status==='failed')fail(e.reason);else{show('prog',false);show('pause',false);live={brief:e.brief,markdown:e.markdown};persist();draw('rep',live,false);setView('live')}}}
+function fail(m,t){show('prog',false);$('err').innerHTML='<b>'+h(t||'Something went wrong')+'</b><p>'+h(m)+'</p>';show('err');if(view==='run')setView(live?'live':smp?'sample':'none',true)}
+function run(){if(!$('role').value.trim()||!$('loc').value.trim()){fail('Please type a job role and a location, for example "Software Engineer" in "Bangalore". (View sample report works with any role you type.)','Missing details');return}
+ stream('/api/runs/stream',{role:$('role').value,location:$('loc').value,seniority:$('sen').value||null,work_mode:$('wm').value,expected_salary:$('cur').value||null,review_plan:$('rev').checked,refresh:$('fresh').checked})}
+function ask(i){show('prog',false);const p=$('pause');
+ if(i.type==='clarification'){p.innerHTML='<h2>The agent needs a few details</h2>'+i.questions.map(q=>`<p><label>${h(q)}<input class="a"></label></p>`).join('')+'<button class="btn" onclick="ans()">Continue</button>'}
+ else{const pl=i.plan;p.innerHTML=`<h2>Review the search plan</h2><div class="g2"><label>Title variants (comma separated)<input id="pt" value="${h(pl.title_variants.join(', '))}"></label><label>Locations<input id="pl" value="${h(pl.locations.join(', '))}"></label><label>Max posting age (days)<input id="pd" type="number" value="${pl.max_days_old}"></label></div><div class="row"><button class="btn" onclick="plan()">Approve &amp; fetch</button></div>`;window._pl=pl}
+ show('pause')}
+function ans(){stream(`/api/runs/${tid}/resume/stream`,{value:[...document.querySelectorAll('.a')].map(x=>x.value)})}
+function plan(){const pl=window._pl,s=x=>x.split(',').map(t=>t.trim()).filter(Boolean),e={title_variants:s($('pt').value),locations:s($('pl').value),max_days_old:+$('pd').value};
+ const same=JSON.stringify(e)===JSON.stringify({title_variants:pl.title_variants,locations:pl.locations,max_days_old:pl.max_days_old});stream(`/api/runs/${tid}/resume/stream`,{value:same?{approved:true}:{plan:e}})}
+function bars(rows,fmt){const m=Math.max(...rows.map(r=>r[1]),1);return rows.map(r=>`<div class="br"><span title="${h(r[0])}">${h(r[0].length>14?r[0].slice(0,13)+'…':r[0])}</span><div class="bar"><i style="width:${r[1]/m*100}%"></i></div><em>${fmt?fmt(r[1]):r[1]}</em></div>`).join('')||'<small>No data</small>'}
+function draw(target,x,demo){const b=x.brief,md=x.markdown,w=target==='smp'?'smp':'live',c=b.compensation,d=b.demand,o=b.hiring_outlook,r=b.recommendations,cur=c.currency,n=b.run_notes,sn=b.seniority||{};
+ const span=(c.max-c.min)||1,pos=v=>((v-c.min)/span*100).toFixed(1);
+ const sal=c.median!=null?`<div class="rng"><i style="left:${pos(c.p25)}%;width:${Math.max(pos(c.p75)-pos(c.p25),2)}%"></i><u style="left:${pos(c.median)}%"></u></div><div class="rl"><span>${money(c.min,cur)}</span><span><b>Median ${money(c.median,cur)}</b></span><span>${money(c.max,cur)}</span></div><p><small>Middle 50%: ${money(c.p25,cur)} – ${money(c.p75,cur)} · ${c.postings_with_valid_salary} postings with usable pay (predicted salaries excluded)</small></p>`:'<p><small>Not enough postings disclose usable pay.</small></p>';
+ $(target).innerHTML=`${demo?`<div class="ban"><b>Sample report</b> for ${h(b.role)} · ${h(b.location)}: invented postings and pay, not live market findings. It used no API calls and no LLM tokens.${x.offline?' (Offline preview built in your browser for the role you typed; start the backend for the full sample.)':''}${(x.notes||[]).map(n=>'<br>'+h(n)).join('')}${live?' <button class="btn s" style="padding:4px 10px;font-size:12px;margin-left:8px" onclick="setView(\'live\')">Back to your analysis</button>':''}</div>`:''}
+<div class="card"><div class="row" style="margin:0;justify-content:space-between"><div><h2>${h(b.role)} · ${h(b.location)}</h2><small>Generated ${h((b.generated_at||'').replace('T',' ').slice(0,16))} · ${h(b.data_source||'')}</small></div><span class="pill ${o.classification.split(' ')[0]}" style="font-size:14px;padding:6px 14px">${h(o.classification)}</span></div>
+<p>${h(b.summary)}</p><small>${h(o.reason)}</small></div>
+<div class="g2" style="margin-bottom:16px">${[[d.relevant_postings,'Relevant postings','📄'],[d.unique_employers,'Hiring employers','🏢'],[money(c.median,cur),'Median salary','💰'],[c.disclosure_rate_pct+'%','Postings disclosing pay',0]].map(k=>`<div class="card kpi" style="margin:0"><div><b>${h(k[0])}</b><span>${k[1]}</span></div>${k[2]?`<div class="ic">${k[2]}</div>`:`<div class="ring" style="background:conic-gradient(var(--ac) ${c.disclosure_rate_pct}%,var(--bd) 0)"><i>${Math.round(c.disclosure_rate_pct)}%</i></div>`}</div>`).join('')}</div>
+<div class="g3"><div class="card"><h2>Salary range</h2>${sal}</div><div class="card"><h2>Recommendation</h2><p><b>${h(r.suggested_job_title)}</b></p><p>Salary band: <b>${r.salary_min!=null?money(r.salary_min,r.currency)+' – '+money(r.salary_max,r.currency):'not enough data'}</b><br><small>${h(r.salary_note)}</small></p><p><small>Lead the job ad with</small><br>${r.top_skills.map(s=>`<span class="chip" style="cursor:default">${h(s)}</span>`).join('')}</p></div></div>
+<div class="g3"><div class="card"><h2>Top skills (% of postings)</h2>${bars(b.skills.slice(0,8).map(s=>[s.skill,s.pct]),v=>v+'%')}</div><div class="card"><h2>Top employers</h2>${bars(d.top_employers)}${sn.distribution&&Object.keys(sn.distribution).length?'<h2 style="margin-top:18px">Seniority mix</h2>'+bars(Object.entries(sn.distribution)):''}</div></div>
+<div class="card"><h2>Insights &amp; evidence</h2>${b.insights.map(i=>`<details><summary><span class="pill ${i.confidence}">${i.confidence}</span> ${h(i.finding)} <small>(${i.evidence_count} postings)</small></summary><p><small>${h(i.reasoning)}</small></p>${i.evidence.map(e=>`<div><a href="${h(safe(e.url))}" target="_blank" rel="noopener">${h(e.title)}</a> <small>${h(e.company||'')} · id ${h(e.posting_id)}</small></div>`).join('')}</details>`).join('')}</div>
+<div class="card"><h2>Run notes</h2><small>${n.search_rounds} search round(s) · ${n.postings_collected_raw} raw → ${n.duplicates_removed} duplicates removed → ${n.postings_relevant} relevant · ${n.batches} batch(es)</small>${n.questions_asked.length?`<details><summary>Questions &amp; answers</summary>${n.questions_asked.map((q,i)=>`<p>${h(q)}<br><b>${h(n.answers_given[i])}</b></p>`).join('')}</details>`:''}
+<details><summary>Assumptions &amp; limitations</summary><ul>${n.assumptions.concat(n.limitations).map(x=>`<li>${h(x)}</li>`).join('')}</ul>${n.errors.length?'<b>Errors</b><ul>'+n.errors.map(x=>`<li>${h(x)}</li>`).join('')+'</ul>':''}</details></div>
+<div class="row"><button class="btn" onclick="dl('json','${w}')">${demo?'Download sample JSON':'Download JSON'}</button>${md?`<button class="btn s" onclick="dl('md','${w}')">${demo?'Download sample Markdown':'Download Markdown'}</button>`:''}</div>`}
+function dl(k,w){const x=w==='smp'?smp:live;if(!x){fail('Run an analysis first: there is no result to download yet. (A sample report has its own download buttons.)','Nothing to download');return}const t=k==='json'?JSON.stringify(x.brief,null,2):x.markdown,a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t]));a.download=(w==='smp'?'sample_':'')+'market_brief.'+k;a.click()}
+function offlineSample(role,loc,sen){
+ let s=0;for(const ch of (role+'|'+loc).toLowerCase())s=(s*31+ch.charCodeAt(0))>>>0;
+ const rnd=()=>{s=(s+0x6D2B79F5)>>>0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+ const FAM=[[/machine learning|\bml\b|\bai\b|data scien/i,['Python','Machine Learning','SQL','TensorFlow','PyTorch','Statistics']],
+  [/data analy|business analy|\bbi\b|analytics/i,['SQL','Excel','Python','Power BI','Tableau','Statistics']],
+  [/data engineer/i,['Python','SQL','Spark','Airflow','AWS','Kafka']],
+  [/devops|sre|cloud|platform|infrastructure/i,['AWS','Kubernetes','Docker','Terraform','CI/CD','Linux']],
+  [/front.?end|\bui\b|react|web developer/i,['JavaScript','React','TypeScript','HTML/CSS','Git','REST APIs']],
+  [/android|ios|mobile/i,['Kotlin','Swift','Java','REST APIs','Git','Firebase']],
+  [/back.?end|software|developer|programmer|engineer|full.?stack/i,['Java','Python','SQL','AWS','Docker','REST APIs']],
+  [/product|project|program|scrum/i,['Agile','JIRA','SQL','Excel','Roadmapping','Stakeholder management']]];
+ const fam=FAM.find(f=>f[0].test(role)),skills=fam?fam[1]:['Communication','MS Excel','Customer service','Reporting','Scheduling','Team leadership'];
+ const inr=/india|bangalore|bengaluru|mumbai|delhi|hyderabad|pune|chennai|kolkata|gurgaon|gurugram|noida|ahmedabad|indore|bhopal|jaipur|kochi/i.test(loc),cur=inr?'INR':'USD',step=inr?50000:1000;
+ const lvl=/senior|\bsr\b|lead|principal|staff/i.test(role+' '+sen)?1.5:/junior|\bjr\b|intern|fresher/i.test(role+' '+sen)?.6:1;
+ const med=Math.round((inr?(fam?1000000:500000):(fam?95000:50000))*lvl*(.85+rnd()*.3)/step)*step;
+ const n=30+Math.floor(rnd()*70),emp=Math.max(6,Math.round(n*(.35+rnd()*.25))),disc=+(25+rnd()*35).toFixed(1),nv=Math.round(n*disc/100);
+ const NAMES=['Acme Analytics','Globex','Initech','Umbrella Corp','Hooli','Stark Systems','Wayne Tech','Vandelay Industries'];let c=Math.max(3,Math.round(n*.1));
+ const tops=NAMES.slice(0,5).map(x=>{const r=[x,c];c=Math.max(1,c-1-Math.floor(rnd()*2));return r});
+ let p=62+rnd()*24;const sk=skills.map(x=>{const r={skill:x,pct:Math.max(10,Math.round(p)),postings:0};r.postings=Math.round(r.pct*n/100);p-=7+rnd()*9;return r});
+ const cls=emp>=25?'Hard to fill':emp>=12?'Competitive':'Favourable',senr=Math.round(n*.25),jun=Math.round(n*.12);
+ const B={role,location:loc,generated_at:new Date().toISOString().slice(0,16),data_source:'Sample data',
+  summary:`Demand for ${role} roles in ${loc} is ${n>=60?'broad':'moderate'}: ${n} relevant postings from ${emp} employers, with a median advertised salary of ${money(med,cur)}. ${skills.slice(0,3).join(', ')} lead the skill requirements.`,
+  hiring_outlook:{classification:cls,reason:`${cls}: ${emp} employers hiring and ${n} relevant postings (illustrative; directional: postings measure employer demand, not candidate supply)`},
+  demand:{relevant_postings:n,unique_employers:emp,top_employers:tops},
+  compensation:{currency:cur,min:Math.round(med*.5),p25:Math.round(med*.75),median:med,p75:Math.round(med*1.3),max:Math.round(med*2.2),postings_with_valid_salary:nv,disclosure_rate_pct:disc},
+  recommendations:{suggested_job_title:role,salary_min:Math.round(med*.75),salary_max:Math.round(med*1.3),currency:cur,salary_note:'Middle 50% of posted annual salaries (P25-P75).',top_skills:skills.slice(0,5)},
+  skills:sk,seniority:{distribution:{'Mid/Unspecified':n-senr-jun,Senior:senr,Junior:jun}},
+  insights:[{finding:`${n} relevant postings from ${emp} employers in the last 30 days.`,confidence:n>=30?'High':'Medium',evidence_count:n,reasoning:`${n} relevant postings (rule: >=30 is High)`,evidence:[]},
+   {finding:`Median annual salary is ${money(med,cur)} across ${nv} postings that disclose pay.`,confidence:nv>=20?'High':nv>=8?'Medium':'Low',evidence_count:nv,reasoning:`${nv} postings with usable salary`,evidence:[]},
+   {finding:`${sk[0].skill} is requested in ${sk[0].pct}% of relevant postings.`,confidence:'High',evidence_count:sk[0].postings,reasoning:`${sk[0].postings} of ${n} postings`,evidence:[]}],
+  run_notes:{search_rounds:1,postings_collected_raw:Math.round(n*1.4),duplicates_removed:Math.round(n*.3),postings_relevant:n,batches:Math.ceil(n/40),questions_asked:[],answers_given:[],assumptions:[],limitations:['Sample data: illustrative only, generated in your browser from the role and location you typed.'],errors:[]}};
+ return B}
+async function sample(){
+ const key=[$('role').value,$('loc').value,$('sen').value].map(v=>v.trim().toLowerCase()).join('|');
+ if(!smpCache[key]){
+  const q=new URLSearchParams({role:$('role').value.trim(),location:$('loc').value.trim(),seniority:$('sen').value.trim()});
+  try{const r=await fetch('/api/sample?'+q,{headers:H()});
+   if(r.status===401){lock(true);return}
+   if(r.status===429){let d={};try{d=await r.json()}catch(e){}fail(d.detail||'Too many requests. Please wait a moment.');return}
+   if(!r.ok)throw new Error('HTTP '+r.status);
+   const j=await r.json();smpCache[key]={brief:j.brief,markdown:j.markdown,notes:j.notes||[]}}
+  catch(e){const rl=$('role').value.trim(),lc=$('loc').value.trim();smpCache[key]={brief:offlineSample(rl||'Data Analyst',lc||'Bangalore',$('sen').value.trim()),markdown:'',offline:true,notes:(rl&&lc)?[]:['You have not typed a '+(!rl&&!lc?'role and location':!rl?'role':'location')+', so this is an example for '+(rl||'Data Analyst')+' in '+(lc||'Bangalore')+'. Type your own to see a sample for it.']}}}
+ smp=smpCache[key];draw('smp',smp,true);setView('sample')}
+function lock(on){show('lock',on);show('form',!on)}
+async function gate(){try{const s=await(await fetch('/api/auth/status')).json();if(s.required){show('so');if(!code)lock(true)}}catch(e){}}
+async function unlock(){code=$('ac').value;const r=await fetch('/api/auth/check',{method:'POST',headers:H()});
+ if(r.ok){sessionStorage.setItem('ac',code);lock(false);show('err',false);restore();if(live&&!smp)setView('live')}else if(r.status===429){let d={};try{d=await r.json()}catch(e){}code='';$('ac').value='';fail(d.detail||'Too many attempts. Please wait a moment.')}else{code='';$('ac').value='';fail('Incorrect access code.')}}
+function signout(){sessionStorage.removeItem('ac');sessionStorage.removeItem('live');code='';location.reload()}
+gate().then(()=>{if($('lock').classList.contains('hide')){restore();if(live&&!smp)setView('live')}});
+if(location.hash==='#demo'||window.__AUTO_DEMO__)sample();
+</script></body></html>
